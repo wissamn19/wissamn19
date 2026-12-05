@@ -20,7 +20,6 @@ class Sam:
         self.building    = "In public, every step documented"
         self.location    = "Algeria"
         self.writing     = "Medium"
-        self.visuals     = "Instagram  →  coming soon"
 
     def say_hi(self):
         print("I don't know everything yet. But I'm showing up every day.")
